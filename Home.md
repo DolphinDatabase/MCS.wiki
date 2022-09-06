@@ -1,1 +1,1 @@
-Welcome to the MCS wiki!
+Welcome!
